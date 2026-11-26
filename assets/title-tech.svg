@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Tecnologías.">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f7dff"/>
+      <stop offset="0.5" stop-color="#7b6bff"/>
+      <stop offset="1" stop-color="#b07bff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .e { font-size: 14px; font-weight: 600; letter-spacing: 0.34em; fill: #8b8b96; }
+    .t { font-size: 58px; font-weight: 700; letter-spacing: -0.035em; }
+    .in { animation: rise 1s cubic-bezier(.16,.84,.24,1) both; }
+    .d { animation-delay: .12s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .in { animation: none; } }
+  </style>
+  <text class="e in" x="600" y="40" text-anchor="middle">STACK</text>
+  <text class="t in d" x="600" y="110" text-anchor="middle" fill="url(#t)">Tecnologías.</text>
+</svg>

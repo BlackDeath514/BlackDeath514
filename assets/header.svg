@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="BlackDeath514. Estudiante de Ingeniería de Software">
+  <defs>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2463ff" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#1a3fd6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#1a3fd6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8a3dff" stop-opacity="0.7"/>
+      <stop offset="0.6" stop-color="#5b23c9" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#5b23c9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e3e9ff"/>
+      <stop offset="1" stop-color="#93b2ff"/>
+    </linearGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#b9cdff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7aa2ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="460" rx="32"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .eyebrow { font-size: 15px; font-weight: 600; letter-spacing: 0.34em; fill: #93b2ff; }
+    .title   { font-size: 96px; font-weight: 700; letter-spacing: -0.04em; }
+    .sub     { font-size: 27px; font-weight: 400; fill: #a1a1aa; letter-spacing: -0.01em; }
+    .pilltxt { font-size: 15px; font-weight: 500; fill: #d4dcf5; letter-spacing: 0.01em; }
+
+    .rise { animation: rise 1.2s cubic-bezier(.16,.84,.24,1) both; }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .30s; }
+    .d3 { animation-delay: .55s; } .d4 { animation-delay: .80s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+
+    .driftA { animation: driftA 16s ease-in-out infinite alternate; }
+    .driftB { animation: driftB 19s ease-in-out infinite alternate; }
+    @keyframes driftA { to { transform: translate(-90px, 40px); } }
+    @keyframes driftB { to { transform: translate(110px, -35px); } }
+
+    .wave { stroke-dasharray: 1700; animation: draw 3.2s cubic-bezier(.4,0,.2,1) both; }
+    .w2 { animation-delay: .25s; } .w3 { animation-delay: .5s; } .w4 { animation-delay: .75s; }
+    @keyframes draw { from { stroke-dashoffset: 1700; } to { stroke-dashoffset: 0; } }
+
+    .shine { animation: shine 7s ease-in-out infinite; }
+    @keyframes shine { 0%, 100% { opacity: .35; } 50% { opacity: .9; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .driftA, .driftB, .wave, .shine { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="460" fill="#04060d"/>
+
+    <!-- luces de fondo -->
+    <ellipse class="driftA" cx="960" cy="40" rx="560" ry="380" fill="url(#glowBlue)"/>
+    <ellipse class="driftB" cx="140" cy="470" rx="520" ry="330" fill="url(#glowViolet)"/>
+    <ellipse cx="620" cy="520" rx="420" ry="160" fill="url(#glowCyan)"/>
+
+    <!-- líneas de luz -->
+    <g fill="none" stroke="url(#streak)" stroke-linecap="round">
+      <path class="wave"    stroke-width="1.6" d="M-60 360 C 200 270, 420 440, 700 350 S 1080 250, 1270 320"/>
+      <path class="wave w2" stroke-width="1.1" opacity=".7" d="M-60 385 C 220 300, 440 465, 720 375 S 1090 280, 1270 350"/>
+      <path class="wave w3" stroke-width="0.8" opacity=".5" d="M-60 410 C 240 330, 460 490, 740 400 S 1100 310, 1270 380"/>
+      <path class="wave w4" stroke-width="0.6" opacity=".35" d="M-60 90 C 260 150, 520 20, 820 95 S 1120 160, 1270 110"/>
+    </g>
+
+    <!-- brillo superior -->
+    <rect class="shine" x="300" y="0" width="600" height="1" fill="url(#streak)"/>
+
+    <!-- texto -->
+    <text class="eyebrow rise d1" x="600" y="138" text-anchor="middle">INGENIERÍA DE SOFTWARE</text>
+    <text class="title rise d2" x="600" y="238" text-anchor="middle" fill="url(#titleFill)">BlackDeath514</text>
+    <text class="sub rise d3" x="600" y="292" text-anchor="middle">Construyo para la web. Automatizo lo demás.</text>
+
+    <!-- etiquetas -->
+    <g class="rise d4">
+      <rect x="378" y="330" width="132" height="38" rx="19" fill="url(#pill)" stroke="#ffffff" stroke-opacity=".12"/>
+      <text class="pilltxt" x="444" y="354" text-anchor="middle">Full stack</text>
+      <rect x="524" y="330" width="152" height="38" rx="19" fill="url(#pill)" stroke="#ffffff" stroke-opacity=".12"/>
+      <text class="pilltxt" x="600" y="354" text-anchor="middle">CI/CD · DevOps</text>
+      <rect x="690" y="330" width="132" height="38" rx="19" fill="url(#pill)" stroke="#ffffff" stroke-opacity=".12"/>
+      <text class="pilltxt" x="756" y="354" text-anchor="middle">Estudiante</text>
+    </g>
+  </g>
+
+  <!-- borde -->
+  <rect x="0.5" y="0.5" width="1199" height="459" rx="31.5" fill="none" stroke="url(#edge)"/>
+</svg>

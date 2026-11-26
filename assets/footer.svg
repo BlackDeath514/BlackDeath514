@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Gracias por pasar">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f7dff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8c7bff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#b07bff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .f { font-size: 16px; font-weight: 500; fill: #8b8b96; letter-spacing: 0.02em; }
+    .pulse { animation: pulse 5s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect class="pulse" x="250" y="20" width="700" height="1.5" rx="1" fill="url(#l)"/>
+  <text class="f" x="600" y="66" text-anchor="middle">Gracias por pasar · Siempre aprendiendo algo nuevo</text>
+</svg>
