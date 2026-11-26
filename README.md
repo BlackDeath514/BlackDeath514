@@ -1,37 +1,62 @@
-<h1 align="center">¡Hola! 👋 Soy BlackDeath514</h1>
 <p align="center">
-  Estudiante de <b>Ingeniería de Software</b> · Desarrollo web full stack · CI/CD con GitHub Actions
+  <img src="assets/header.svg" width="100%" alt="BlackDeath514. Estudiante de Ingeniería de Software. Construyo para la web. Automatizo lo demás." />
 </p>
 
----
+<br />
 
-### 🧑‍💻 Sobre mí
+<p align="center">
+  <img src="assets/title-about.svg" width="100%" alt="Sobre mí." />
+</p>
 
-- 🎓 Estudio Ingeniería de Software y uso GitHub para documentar lo que aprendo.
-- 🌐 Desarrollo aplicaciones web con **React**, **Node.js** y **Express**.
-- ⚙️ Automatizo pruebas y despliegues con **GitHub Actions** y **Jest**.
-- 🗄️ Trabajo con bases de datos **PostgreSQL** y **SQL Server**.
-- 🌱 Ahora mismo estoy aprendiendo sobre sistemas distribuidos y buenas prácticas de DevOps.
+<p align="center">
+  <img src="assets/features.svg" width="100%" alt="Web full stack con React, Node.js y Express. CI/CD con Jest y GitHub Actions. Datos con PostgreSQL y SQL Server." />
+</p>
 
-### 🛠️ Tecnologías
+<p align="center">
+  🌱 <b>Ahora mismo:</b> aprendiendo sistemas distribuidos y buenas prácticas de DevOps.
+</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,express&theme=dark" alt="Frontend y backend" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,githubactions,git,github,vercel,vscode&theme=dark" alt="Bases de datos y herramientas" />
+<br />
+
+<p align="center">
+  <img src="assets/title-tech.svg" width="100%" alt="Tecnologías." />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,express,postgres&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, React, Node.js, Express, PostgreSQL" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,githubactions,git,github,vercel,vscode&theme=dark" alt="C#, .NET, GitHub Actions, Git, GitHub, Vercel, VS Code" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/title-stats.svg" width="100%" alt="Lenguajes." />
+</p>
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlackDeath514&layout=compact&card_width=420&hide_border=true&border_radius=20&bg_color=0b0f1c&title_color=93b2ff&text_color=c9d1e3&locale=es" alt="Lenguajes más usados" />
 </p>
 
 <!-- 🚀 Proyectos destacados: se agregarán cuando los proyectos estén mejorados -->
 
-### 📊 Estadísticas
+<br />
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=BlackDeath514&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlackDeath514&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
+<p align="center">
+  <img src="assets/title-contact.svg" width="100%" alt="Hablemos." />
 </p>
 
-### 📫 Contacto
+<!-- Reemplaza TU-USUARIO y TU-CORREO por los tuyos, o borra el botón que no uses -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0b0f1c?style=for-the-badge&logo=linkedin&logoColor=93b2ff" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:TU-CORREO@ejemplo.com"><img src="https://img.shields.io/badge/Email-0b0f1c?style=for-the-badge&logo=gmail&logoColor=b07bff" alt="Email" /></a>
+  &nbsp;
+  <a href="https://github.com/BlackDeath514"><img src="https://img.shields.io/badge/GitHub-0b0f1c?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+</p>
 
-<!-- Reemplaza los enlaces por los tuyos o borra los que no uses -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU-CORREO@ejemplo.com)
+<br />
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Gracias por pasar." />
+</p>
