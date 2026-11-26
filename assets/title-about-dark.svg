@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Sobre mí.">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Display&quot;, &quot;Segoe UI Variable Display&quot;, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; }
+    .t { font-size: 56px; font-weight: 700; letter-spacing: -0.04em; fill: #f5f5f7; }
+    .in { animation: rise 1.1s cubic-bezier(.16,.84,.24,1) both; }
+    .d1 { animation-delay: .08s; } .d2 { animation-delay: .22s; } .d3 { animation-delay: .4s; } .d4 { animation-delay: .6s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .in { animation: none; } }
+  </style>
+  <text class="t in" x="600" y="78" text-anchor="middle">Sobre mí.</text>
+</svg>

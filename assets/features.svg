@@ -1,82 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Web full stack con React, Node.js y Express. CI/CD con Jest y GitHub Actions. Datos con PostgreSQL y SQL Server.">
-  <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0f1424"/>
-      <stop offset="1" stop-color="#080b14"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
-    </linearGradient>
-    <linearGradient id="iBlue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4f7dff"/><stop offset="1" stop-color="#1d3fd8"/>
-    </linearGradient>
-    <linearGradient id="iViolet" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a66bff"/><stop offset="1" stop-color="#5b23c9"/>
-    </linearGradient>
-    <linearGradient id="iCyan" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38e1f5"/><stop offset="1" stop-color="#0e7fa8"/>
-    </linearGradient>
-    <radialGradient id="gBlue"><stop offset="0" stop-color="#2f5dff" stop-opacity=".45"/><stop offset="1" stop-color="#2f5dff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gViolet"><stop offset="0" stop-color="#8a3dff" stop-opacity=".45"/><stop offset="1" stop-color="#8a3dff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gCyan"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-    <clipPath id="c0"><rect x="1" y="1" width="374" height="306" rx="26"/></clipPath>
-    <clipPath id="c1"><rect x="413" y="1" width="374" height="306" rx="26"/></clipPath>
-    <clipPath id="c2"><rect x="825" y="1" width="374" height="306" rx="26"/></clipPath>
-  </defs>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Web full stack con React, Node.js y Express. CI/CD con Jest y GitHub Actions. Datos con PostgreSQL y SQL Server.">
   <style>
-    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
-    .h    { font-size: 30px; font-weight: 700; fill: #f5f7ff; letter-spacing: -0.02em; }
-    .p    { font-size: 19px; font-weight: 400; fill: #a1a1aa; }
-    .tag  { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; }
-    .glyph{ font-size: 22px; font-weight: 700; fill: #ffffff; letter-spacing: -0.04em; }
-    .in { animation: rise 1s cubic-bezier(.16,.84,.24,1) both; }
-    .a1 { animation-delay: .05s; } .a2 { animation-delay: .2s; } .a3 { animation-delay: .35s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    text { font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Display&quot;, &quot;Segoe UI Variable Display&quot;, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; }
+    .h { font-size: 32px; font-weight: 700; letter-spacing: -0.025em; fill: #1d1d1f; }
+    .p { font-size: 20px; font-weight: 400; fill: #6e6e73; }
+    .in { animation: rise 1.1s cubic-bezier(.16,.84,.24,1) both; }
+    .d1 { animation-delay: .08s; } .d2 { animation-delay: .22s; } .d3 { animation-delay: .4s; } .d4 { animation-delay: .6s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
     @media (prefers-reduced-motion: reduce) { .in { animation: none; } }
   </style>
-
-  <!-- Tarjeta 1: Web -->
-  <g class="in a1">
-    <rect x="1" y="1" width="374" height="306" rx="26" fill="url(#card)"/>
-    <g clip-path="url(#c0)"><ellipse cx="330" cy="10" rx="230" ry="170" fill="url(#gBlue)"/></g>
-    <rect x="1" y="1" width="374" height="306" rx="26" fill="none" stroke="url(#edge)"/>
-    <rect x="36" y="40" width="60" height="60" rx="17" fill="url(#iBlue)"/>
-    <text class="glyph" x="66" y="78" text-anchor="middle">&lt;/&gt;</text>
-    <text class="h" x="36" y="162">Web full stack</text>
-    <text class="p" x="36" y="200">Interfaces con React y APIs</text>
-    <text class="p" x="36" y="227">con Node.js y Express.</text>
-    <text class="tag" x="36" y="272" fill="#7da0ff">REACT · NODE.JS · EXPRESS</text>
-  </g>
-
-  <!-- Tarjeta 2: CI/CD -->
-  <g class="in a2">
-    <rect x="413" y="1" width="374" height="306" rx="26" fill="url(#card)"/>
-    <g clip-path="url(#c1)"><ellipse cx="742" cy="10" rx="230" ry="170" fill="url(#gViolet)"/></g>
-    <rect x="413" y="1" width="374" height="306" rx="26" fill="none" stroke="url(#edge)"/>
-    <rect x="448" y="40" width="60" height="60" rx="17" fill="url(#iViolet)"/>
-    <path d="M478 70 C470 60 456 60 456 70 C456 80 470 80 478 70 C486 60 500 60 500 70 C500 80 486 80 478 70 Z" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round"/>
-    <text class="h" x="448" y="162">CI/CD</text>
-    <text class="p" x="448" y="200">Pruebas con Jest y despliegues</text>
-    <text class="p" x="448" y="227">automáticos en cada cambio.</text>
-    <text class="tag" x="448" y="272" fill="#b48bff">GITHUB ACTIONS · JEST · VERCEL</text>
-  </g>
-
-  <!-- Tarjeta 3: Datos -->
-  <g class="in a3">
-    <rect x="825" y="1" width="374" height="306" rx="26" fill="url(#card)"/>
-    <g clip-path="url(#c2)"><ellipse cx="1154" cy="10" rx="230" ry="170" fill="url(#gCyan)"/></g>
-    <rect x="825" y="1" width="374" height="306" rx="26" fill="none" stroke="url(#edge)"/>
-    <rect x="860" y="40" width="60" height="60" rx="17" fill="url(#iCyan)"/>
-    <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round">
-      <ellipse cx="890" cy="58" rx="15" ry="5.5"/>
-      <path d="M875 58 V82 C875 85 882 87.5 890 87.5 C898 87.5 905 85 905 82 V58"/>
-      <path d="M875 70 C875 73 882 75.5 890 75.5 C898 75.5 905 73 905 70"/>
-    </g>
-    <text class="h" x="860" y="162">Datos</text>
-    <text class="p" x="860" y="200">Modelado y consultas en</text>
-    <text class="p" x="860" y="227">PostgreSQL y SQL Server.</text>
-    <text class="tag" x="860" y="272" fill="#5fdcf0">POSTGRESQL · SQL SERVER · C#</text>
-  </g>
+  <g transform="translate(0 0)"><g class="in d1">
+    <rect x="0" y="0" width="376" height="290" rx="26" fill="none" stroke="#d2d2d7" stroke-width="1.5"/>
+    <path d="M58 62 L46 74 L58 86 M82 62 L94 74 L82 86 M74 58 L66 90" fill="none" stroke="#0071e3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="40" y="168">Web full stack</text>
+    <text class="p" x="40" y="208">Interfaces con React y APIs</text>
+    <text class="p" x="40" y="236">con Node.js y Express.</text>
+  </g></g>
+  <g transform="translate(412 0)"><g class="in d2">
+    <rect x="0" y="0" width="376" height="290" rx="26" fill="none" stroke="#d2d2d7" stroke-width="1.5"/>
+    <path d="M70 74 C62 64 48 64 48 74 C48 84 62 84 70 74 C78 64 92 64 92 74 C92 84 78 84 70 74 Z" fill="none" stroke="#0071e3" stroke-width="3.2" stroke-linejoin="round"/>
+    <text class="h" x="40" y="168">CI/CD</text>
+    <text class="p" x="40" y="208">Pruebas con Jest y despliegues</text>
+    <text class="p" x="40" y="236">automáticos en cada cambio.</text>
+  </g></g>
+  <g transform="translate(824 0)"><g class="in d3">
+    <rect x="0" y="0" width="376" height="290" rx="26" fill="none" stroke="#d2d2d7" stroke-width="1.5"/>
+    <g fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round"><ellipse cx="70" cy="62" rx="15" ry="5.5"/><path d="M55 62 V86 C55 89 62 91.5 70 91.5 C78 91.5 85 89 85 86 V62"/><path d="M55 74 C55 77 62 79.5 70 79.5 C78 79.5 85 77 85 74"/></g>
+    <text class="h" x="40" y="168">Datos</text>
+    <text class="p" x="40" y="208">Modelado y consultas en</text>
+    <text class="p" x="40" y="236">PostgreSQL y SQL Server.</text>
+  </g></g>
 </svg>
