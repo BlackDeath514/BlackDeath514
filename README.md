@@ -39,7 +39,7 @@
   </picture>
 </p>
 
-<!-- Proyectos destacados: se agregarán cuando los proyectos estén mejorados -->
+<!-- Proyectos destacados: se agregarán cuando los proyectos estén mejorados d-->
 
 <br />
 
@@ -52,7 +52,7 @@
 
 <!-- Reemplaza TU-USUARIO y TU-CORREO por los tuyos, o borra el enlace que no uses -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/cristopher-pionce-mendez-76a828229/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:TU-CORREO@ejemplo.com">Email</a>
   &nbsp;·&nbsp;
